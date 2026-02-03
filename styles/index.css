@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Helvetica;
+}
+
+.navbar {
+    height: 80px;
+    position: sticky;
+    top: 0px;
+    z-index: 2;
+}
+
+.navbar-brand {
+    margin-right: 100px;
+}
+
+.carousel-item img {
+    height: 550px;
+    background-position: cover;
+    object-fit: cover;
+}
+
+#Men > h1, #Women > h1, #Kid > h1 {
+    font-weight: bold;
+    text-align: center;
+    margin: 50px 0px;
+}
+
+.cardParent {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
